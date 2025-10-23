@@ -1,0 +1,110 @@
+header {
+    width: 300px;
+    height: 300px;
+    background-color: lightpink;
+    color: #000;
+}
+
+main {
+    width: 300px;
+    height: 300px;
+    background-color: lightblue;
+    color: #000;
+}
+
+footer {
+    width: 300px;
+    height: 300px;
+    background-color: lightgreen;
+    color: #000;
+}
+
+.przezroczyste-tlo {
+    width: 300px;
+    height: 200px;
+    background-color: rgba(0, 0, 255, 0.5);
+}
+
+.przezroczysty-element {
+    width: 300px;
+    height: 200px;
+    background-color: blue;
+    opacity: 0.5;
+}
+
+.hero {
+    height: 60vh;
+    background-image: url('zob.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.box {
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  background-image: url('box.jpg');
+}
+
+.box1 {
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.box2 {
+  background-repeat: repeat-x;
+}
+
+.box3 {
+  background-repeat: repeat;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.pos {
+  width: 100px;
+  height: 100px;
+  border: 2px solid #000000;
+  background-image: url('box.jpg');
+  background-repeat: no-repeat;
+  background-size: 50px 50px;
+}
+
+.pos1 { 
+    background-position: left top; 
+}
+.pos2 { 
+    background-position: center top;
+ }
+.pos3 { 
+    background-position: right top;
+ }
+
+.pos4 { 
+    background-position: left center;
+ }
+.pos5 {
+     background-position: center center;
+ }
+.pos6 {
+     background-position: right center;
+}
+
+.pos7 {
+    background-position: left bottom;
+ }
+.pos8 {
+     background-position: center bottom;
+}
+.pos9 {
+     background-position: right bottom;
+ }
